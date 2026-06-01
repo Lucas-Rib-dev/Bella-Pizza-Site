@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bella Pizza - Home</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="nav">
+          <div class="logo">Bella Pizza</div>
+          <nav class="menu">
+            <a href="#home">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <!-- Hero section -->
+    <section class="hero-section">
+  
+</div>
+      <div class="hero-content">
+        <h1>Sinta o Aroma</h1>
+        <p>
+          Pizzas muito saborosas para aproveitar o fim de semana!
+        </p>
+
+        <!-- Botão CTA (Call to action) -->
+
+        <button class="btn-primary">Conheça Nossas Pizzas</button>
+            <div class="cta-container">
+    <span class="badge">Oferta!</span>
+      </div>
+    </section>
+
+    <!-- Seção de produtos -->
+    <section id="produtos" class="produtos">
+      <div class="container-div">
+        <h2>Nossas Pizzas</h2>
+      <div class="container"></div>
+        <!-- Cards de produtos -->
+        <div class="cards-container">
+        <!-- Produto 01 -->
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1618213837799-25d5552820d3?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Café Expresso"/>
+          <div class="card-content">
+            <h3>Frango com Catupiry</h3>
+            <p>
+              Combina frango desfiado com a cremosidade do requeijão. 
+            </p>
+            <span class="preco">R$ 38,90</span>
+            <button type="button" class="btn-pedir">PEDIR</button>
+          </div>
+        </div>
+
+        <!-- Produto 02 -->
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1578301807752-33631801f8aa?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Café Cappuccino" />
+          <div class="card-content">
+            <h3>Calabresa</h3>
+            <p>A cobertura principal é feita com linguiça calabresa (geralmente fatiada) e cebola em rodelas ou tiras.</p>
+            <span class="preco">R$ 35,90</span>
+              <button type="button" class="btn-pedir">PEDIR</button>
+          </div>
+        </div>
+
+<div class="card">
+          <img src="https://images.unsplash.com/photo-1621070766841-a7bf1ee96df0?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Pizza Bolonhesa" />
+          <div class="card-content">
+            <h3>Bolonhesa</h3>
+            <p>Combina a clássica massa de pizza italiana com o encorpado molho à bolonhesa</p>
+            <span class="preco">R$ 34,90</span>
+              <button type="button" class="btn-pedir">PEDIR</button>
+          </div>
+        </div>
+
+        </div>
+
+    
+<section id="sobre" class="sobre-nos">
+  <div class="container-div">
+    <h2>Sobre nós</h2>
+  </div>
+  <div class="sobre-noss">
+    <img src="https://images.unsplash.com/photo-1570946581013-83b974ed3fb7?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+    <p>Possuímos uma grande variedade de pizzas preparadas com todo carinho, dedicação e amor pela culinária. Utilizamos ingredientes selecionados, massas artesanais e receitas especiais para garantir sabor, qualidade e frescor em cada fatia. Nosso objetivo é proporcionar momentos únicos para você, sua família e seus amigos, transformando cada pedido em uma experiência deliciosa e inesquecível. Seja para um jantar especial, uma comemoração ou simplesmente para matar a vontade de uma boa pizza, a Bella Pizza está sempre pronta para levar até você o melhor da tradição e do sabor. 🍕❤️</p>
+  </div>
+</section>
+
+<section id="contato" class="contato">
+    <div class="container">
+
+        <h2>Entre em Contato</h2>
+
+        <form id="formContato">
+
+            <input
+                type="text"
+                placeholder="Seu nome"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Seu e-mail"
+                required
+            >
+
+            <textarea
+                placeholder="Digite sua mensagem"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn-primary">
+                Enviar Mensagem
+            </button>
+
+        </form>
+
+    </div>
+</section>
+<br><br><br><br>
+<hr>
+<footer class="footer">
+<p>Copyright © 2026 Bella Pizza. Todos os direitos reservados.</p>
+
+</footer>
+<div id="modal" class="modal">
+
+    <div class="modal-content">
+
+        <h2>✅ Mensagem enviada!</h2>
+
+        <p>
+            Obrigado pelo contato. Em breve retornaremos sua mensagem.
+        </p>
+
+        <button id="fecharModal" class="btn btn-primary">
+            Fechar
+        </button>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+  </body>
+</html>
